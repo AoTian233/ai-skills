@@ -121,50 +121,6 @@ codex plugin add ai-skills@ai-skills
 （或直接把 ai-ppt Skill 交给 Agent，由它主动引导开场）
 ```
 
-<details>
-<summary>📸 样例成片效果预览（完整 7 页，节选自 <code>skills/ai-ppt/assets/example/</code>：《一个好的PPT，包含哪些因素？》）</summary>
-
-<table>
-  <tr>
-    <td colspan="2" align="center">
-      <b>P01 · 封面</b><br />
-      <img src="./skills/ai-ppt/assets/example/pages/p01.jpg" alt="P01 封面" width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <b>P02 · 目录（四件事）</b><br />
-      <img src="./skills/ai-ppt/assets/example/pages/p02.jpg" alt="P02 目录" width="100%" />
-    </td>
-    <td width="50%" align="center">
-      <b>P03 · 01 判断标准</b><br />
-      <img src="./skills/ai-ppt/assets/example/pages/p03.jpg" alt="P03 判断标准" width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <b>P04 · 02 结构</b><br />
-      <img src="./skills/ai-ppt/assets/example/pages/p04.jpg" alt="P04 结构" width="100%" />
-    </td>
-    <td width="50%" align="center">
-      <b>P05 · 03 视觉</b><br />
-      <img src="./skills/ai-ppt/assets/example/pages/p05.jpg" alt="P05 视觉" width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <b>P06 · 04 讲述</b><br />
-      <img src="./skills/ai-ppt/assets/example/pages/p06.jpg" alt="P06 讲述" width="100%" />
-    </td>
-    <td width="50%" align="center">
-      <b>P07 · 结语</b><br />
-      <img src="./skills/ai-ppt/assets/example/pages/p07.jpg" alt="P07 结语" width="100%" />
-    </td>
-  </tr>
-</table>
-
-</details>
-
 **配套脚本与目录**
 
 - `scripts/doctor.py`：一键检查 `python-pptx`、`Pillow`、`imageio-ffmpeg` 与本机 Office COM 环境
@@ -176,6 +132,34 @@ codex plugin add ai-skills@ai-skills
 
 </td></tr>
 </table>
+
+<details>
+<summary>📸 样例成片效果预览（完整 7 页，节选自 <code>skills/ai-ppt/assets/example/</code>：《一个好的PPT，包含哪些因素？》）</summary>
+
+<p align="center">
+  <img src="./skills/ai-ppt/assets/example/pages/p01.jpg" alt="P01 封面" width="97%" /><br />
+  <sub><b>P01 · 封面</b></sub>
+</p>
+
+<p align="center">
+  <img src="./skills/ai-ppt/assets/example/pages/p02.jpg" alt="P02 目录" width="48%" />
+  <img src="./skills/ai-ppt/assets/example/pages/p03.jpg" alt="P03 01 判断标准" width="48%" /><br />
+  <sub><b>P02 · 目录（四件事）</b>　｜　<b>P03 · 01 判断标准</b></sub>
+</p>
+
+<p align="center">
+  <img src="./skills/ai-ppt/assets/example/pages/p04.jpg" alt="P04 02 结构" width="48%" />
+  <img src="./skills/ai-ppt/assets/example/pages/p05.jpg" alt="P05 03 视觉" width="48%" /><br />
+  <sub><b>P04 · 02 结构</b>　｜　<b>P05 · 03 视觉</b></sub>
+</p>
+
+<p align="center">
+  <img src="./skills/ai-ppt/assets/example/pages/p06.jpg" alt="P06 04 讲述" width="48%" />
+  <img src="./skills/ai-ppt/assets/example/pages/p07.jpg" alt="P07 结语" width="48%" /><br />
+  <sub><b>P06 · 04 讲述</b>　｜　<b>P07 · 结语</b></sub>
+</p>
+
+</details>
 
 ---
 

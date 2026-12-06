@@ -99,54 +99,38 @@ Starting from a single topic (or rough idea), `ai-ppt` walks through research, s
 - **Two confirmation gates**: Confirms the full slide-by-slide script first, then generates only 2 sample slides (cover + densest slide) before rendering the full deck.
 - **Automated assembly & QA**: Includes `doctor.py`, `contact_sheet.py`, `build_deck.py`, `prep_video.py`, and Windows Office COM `export_qa.ps1`.
 
-<details>
-<summary>📸 Sample Slides Preview (All 7 slides from <code>skills/ai-ppt/assets/example/</code>)</summary>
-
-<table>
-  <tr>
-    <td colspan="2" align="center">
-      <b>P01 · Cover</b><br />
-      <img src="./skills/ai-ppt/assets/example/pages/p01.jpg" alt="P01 Cover" width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <b>P02 · Agenda</b><br />
-      <img src="./skills/ai-ppt/assets/example/pages/p02.jpg" alt="P02 Agenda" width="100%" />
-    </td>
-    <td width="50%" align="center">
-      <b>P03 · 01 Criterion</b><br />
-      <img src="./skills/ai-ppt/assets/example/pages/p03.jpg" alt="P03 Criterion" width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <b>P04 · 02 Structure</b><br />
-      <img src="./skills/ai-ppt/assets/example/pages/p04.jpg" alt="P04 Structure" width="100%" />
-    </td>
-    <td width="50%" align="center">
-      <b>P05 · 03 Visuals</b><br />
-      <img src="./skills/ai-ppt/assets/example/pages/p05.jpg" alt="P05 Visuals" width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <b>P06 · 04 Delivery</b><br />
-      <img src="./skills/ai-ppt/assets/example/pages/p06.jpg" alt="P06 Delivery" width="100%" />
-    </td>
-    <td width="50%" align="center">
-      <b>P07 · Summary</b><br />
-      <img src="./skills/ai-ppt/assets/example/pages/p07.jpg" alt="P07 Summary" width="100%" />
-    </td>
-  </tr>
-</table>
-
-</details>
-
 → [SKILL.md](./skills/ai-ppt/SKILL.md)
 
 </td></tr>
 </table>
+
+<details>
+<summary>📸 Sample Slides Preview (All 7 slides from <code>skills/ai-ppt/assets/example/</code>)</summary>
+
+<p align="center">
+  <img src="./skills/ai-ppt/assets/example/pages/p01.jpg" alt="P01 Cover" width="97%" /><br />
+  <sub><b>P01 · Cover</b></sub>
+</p>
+
+<p align="center">
+  <img src="./skills/ai-ppt/assets/example/pages/p02.jpg" alt="P02 Agenda" width="48%" />
+  <img src="./skills/ai-ppt/assets/example/pages/p03.jpg" alt="P03 01 Criterion" width="48%" /><br />
+  <sub><b>P02 · Agenda</b>　｜　<b>P03 · 01 Criterion</b></sub>
+</p>
+
+<p align="center">
+  <img src="./skills/ai-ppt/assets/example/pages/p04.jpg" alt="P04 02 Structure" width="48%" />
+  <img src="./skills/ai-ppt/assets/example/pages/p05.jpg" alt="P05 03 Visuals" width="48%" /><br />
+  <sub><b>P04 · 02 Structure</b>　｜　<b>P05 · 03 Visuals</b></sub>
+</p>
+
+<p align="center">
+  <img src="./skills/ai-ppt/assets/example/pages/p06.jpg" alt="P06 04 Delivery" width="48%" />
+  <img src="./skills/ai-ppt/assets/example/pages/p07.jpg" alt="P07 Summary" width="48%" /><br />
+  <sub><b>P06 · 04 Delivery</b>　｜　<b>P07 · Summary</b></sub>
+</p>
+
+</details>
 
 ---
 
