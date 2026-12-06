@@ -1,0 +1,19 @@
+{
+  "name": "ai-skills",
+  "description": "AoTian233 个人自制的 AI Agent Skills 合集：ai-ppt 等。",
+  "owner": {
+    "name": "AoTian233"
+  },
+  "plugins": [
+    {
+      "name": "ai-skills",
+      "description": "Personal collection of custom AI Agent Skills.",
+      "version": "1.0.0",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/ai-ppt"
+      ]
+    }
+  ]
+}

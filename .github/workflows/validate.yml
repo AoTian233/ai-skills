@@ -1,0 +1,59 @@
+name: Validate skills
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate skill directories and marketplace manifest
+        run: |
+          python - <<'PY'
+          import json
+          import pathlib
+          import re
+
+          root = pathlib.Path(".")
+          skills_dir = root / "skills"
+          assert skills_dir.is_dir(), "skills/ directory missing"
+
+          skill_dirs = sorted(p for p in skills_dir.iterdir() if p.is_dir())
+          assert skill_dirs, "no skill directories found under skills/"
+
+          found_paths = set()
+          for sdir in skill_dirs:
+              skill_md = sdir / "SKILL.md"
+              assert skill_md.is_file(), f"missing SKILL.md in {sdir}"
+              text = skill_md.read_text(encoding="utf-8")
+              m = re.match(r"^---\r?\n(.*?)\r?\n---", text, re.S)
+              assert m, f"missing YAML frontmatter in {skill_md}"
+              fm = m.group(1)
+              assert re.search(r"(?m)^name:\s*\S+", fm), f"missing name in {skill_md}"
+              assert re.search(r"(?m)^description:\s*\S+", fm), f"missing description in {skill_md}"
+              found_paths.add(f"./skills/{sdir.name}")
+              print(f"OK skill: {sdir.name}")
+
+          manifest = root / ".claude-plugin" / "marketplace.json"
+          assert manifest.is_file(), "missing .claude-plugin/marketplace.json"
+          data = json.loads(manifest.read_text(encoding="utf-8"))
+          declared = set()
+          for plugin in data.get("plugins", []):
+              for sp in plugin.get("skills", []):
+                  assert (root / sp).is_dir(), f"marketplace skill path missing: {sp}"
+                  declared.add(sp)
+
+          assert declared == found_paths, (
+              f"marketplace skills mismatch: declared={sorted(declared)} vs found={sorted(found_paths)}"
+          )
+          print("OK marketplace.json:", sorted(declared))
+          PY

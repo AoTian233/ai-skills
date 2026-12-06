@@ -1,0 +1,18 @@
+{
+  "_comment": "最小可用 manifest。相对路径按本文件所在文件夹解析。cache_dir 单独放，不要和 pages 同目录。notes 就是逐页口播词，会写进演讲者备注。",
+  "output": "deck.pptx",
+  "cache_dir": "_cache",
+  "slide_size": [13.333, 7.5],
+  "max_width": 2000,
+  "jpeg_quality": 90,
+  "slides": [
+    {
+      "image": "pages/p01.png",
+      "notes": "【动作】站定环视，再开口。\n\n（这一页的完整口播词）"
+    },
+    {
+      "image": "pages/p02.png",
+      "notes": "【动作】手指目录，不逐条念。\n\n（这一页的完整口播词）"
+    }
+  ]
+}
