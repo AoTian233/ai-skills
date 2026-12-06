@@ -122,11 +122,46 @@ codex plugin add ai-skills@ai-skills
 ```
 
 <details>
-<summary>📸 样例成片效果预览（节选自 <code>skills/ai-ppt/assets/example/</code>：《一个好的PPT，包含哪些因素？》）</summary>
+<summary>📸 样例成片效果预览（完整 7 页，节选自 <code>skills/ai-ppt/assets/example/</code>：《一个好的PPT，包含哪些因素？》）</summary>
 
-| 封面页（p01） | 正文页（p03 · 判断标准） |
-|---|---|
-| ![封面样例](./skills/ai-ppt/assets/example/pages/p01.jpg) | ![正文样例](./skills/ai-ppt/assets/example/pages/p03.jpg) |
+<table>
+  <tr>
+    <td colspan="2" align="center">
+      <b>P01 · 封面</b><br />
+      <img src="./skills/ai-ppt/assets/example/pages/p01.jpg" alt="P01 封面" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <b>P02 · 目录（四件事）</b><br />
+      <img src="./skills/ai-ppt/assets/example/pages/p02.jpg" alt="P02 目录" width="100%" />
+    </td>
+    <td width="50%" align="center">
+      <b>P03 · 01 判断标准</b><br />
+      <img src="./skills/ai-ppt/assets/example/pages/p03.jpg" alt="P03 判断标准" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <b>P04 · 02 结构</b><br />
+      <img src="./skills/ai-ppt/assets/example/pages/p04.jpg" alt="P04 结构" width="100%" />
+    </td>
+    <td width="50%" align="center">
+      <b>P05 · 03 视觉</b><br />
+      <img src="./skills/ai-ppt/assets/example/pages/p05.jpg" alt="P05 视觉" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <b>P06 · 04 讲述</b><br />
+      <img src="./skills/ai-ppt/assets/example/pages/p06.jpg" alt="P06 讲述" width="100%" />
+    </td>
+    <td width="50%" align="center">
+      <b>P07 · 结语</b><br />
+      <img src="./skills/ai-ppt/assets/example/pages/p07.jpg" alt="P07 结语" width="100%" />
+    </td>
+  </tr>
+</table>
 
 </details>
 

@@ -100,11 +100,46 @@ Starting from a single topic (or rough idea), `ai-ppt` walks through research, s
 - **Automated assembly & QA**: Includes `doctor.py`, `contact_sheet.py`, `build_deck.py`, `prep_video.py`, and Windows Office COM `export_qa.ps1`.
 
 <details>
-<summary>📸 Sample Slides Preview (from <code>skills/ai-ppt/assets/example/</code>)</summary>
+<summary>📸 Sample Slides Preview (All 7 slides from <code>skills/ai-ppt/assets/example/</code>)</summary>
 
-| Cover (`p01`) | Content (`p03`) |
-|---|---|
-| ![Cover Sample](./skills/ai-ppt/assets/example/pages/p01.jpg) | ![Content Sample](./skills/ai-ppt/assets/example/pages/p03.jpg) |
+<table>
+  <tr>
+    <td colspan="2" align="center">
+      <b>P01 · Cover</b><br />
+      <img src="./skills/ai-ppt/assets/example/pages/p01.jpg" alt="P01 Cover" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <b>P02 · Agenda</b><br />
+      <img src="./skills/ai-ppt/assets/example/pages/p02.jpg" alt="P02 Agenda" width="100%" />
+    </td>
+    <td width="50%" align="center">
+      <b>P03 · 01 Criterion</b><br />
+      <img src="./skills/ai-ppt/assets/example/pages/p03.jpg" alt="P03 Criterion" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <b>P04 · 02 Structure</b><br />
+      <img src="./skills/ai-ppt/assets/example/pages/p04.jpg" alt="P04 Structure" width="100%" />
+    </td>
+    <td width="50%" align="center">
+      <b>P05 · 03 Visuals</b><br />
+      <img src="./skills/ai-ppt/assets/example/pages/p05.jpg" alt="P05 Visuals" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <b>P06 · 04 Delivery</b><br />
+      <img src="./skills/ai-ppt/assets/example/pages/p06.jpg" alt="P06 Delivery" width="100%" />
+    </td>
+    <td width="50%" align="center">
+      <b>P07 · Summary</b><br />
+      <img src="./skills/ai-ppt/assets/example/pages/p07.jpg" alt="P07 Summary" width="100%" />
+    </td>
+  </tr>
+</table>
 
 </details>
 
